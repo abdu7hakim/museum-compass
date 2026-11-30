@@ -1,0 +1,130 @@
+Kahoot Test (10 ta savol)
+1-savol
+«Sekin kuzatish» usulida obyektga qancha vaqt davomida jim qaraladi?
+
+A) 10–15 soniya
+
+B) 60–120 soniya
+
+C) 15–20 daqiqa
+
+D) 1 soat
+
+To‘g‘ri javob: B
+
+2-savol
+«Sekin kuzatish» jarayonida eksponat yorlig‘i qachon ochiladi?
+
+A) Kuzatuvdan keyin
+
+B) Kirish eshigida
+
+C) Kuzatuv boshlanishidan 5 daqiqa oldin
+
+D) Test tugagach
+
+To‘g‘ri javob: A
+
+3-savol
+Obyektda bevosita kuzatiladigan yoki ishonchli manbada qayd etilgan belgi nima deyiladi?
+
+A) Taxmin
+
+B) Dalil
+
+C) Tekshiruv savoli
+
+D) Ssenariy
+
+To‘g‘ri javob: B
+
+4-savol
+Taxminni tasdiqlash yoki rad etish uchun qaysi ma’lumot kerakligini ko‘rsatadigan savol qanday ataladi?
+
+A) Tekshiruv savoli
+
+B) Baholash mezoni
+
+C) Kirish savoli
+
+D) Yakuniy xulosa
+
+To‘g‘ri javob: A
+
+5-savol
+«Provenans» deganda nimani tushunamiz?
+
+A) Obyektning kelib chiqish va egalik tarixi
+
+B) Muzey zalidagi yorug‘lik darajasi
+
+C) Chipta narxlari jadvali
+
+D) Ekskursovodning nutq tezligi
+
+To‘g‘ri javob: A
+
+6-savol
+Agar obyekt provenansida ma’lumot yetishmasa, nima qilish kerak?
+
+A) O‘ylab topib yozish
+
+B) «Noma’lum» yoki «tekshirilmoqda» deb halol yozish
+
+C) Jadvalni bo‘sh qoldirib yashirish
+
+D) Boshqa buyum tarixini ko‘chirish
+
+To‘g‘ri javob: B
+
+7-savol
+Obyektning yaratilishi, egalari, ko‘chishi va bugungi namoyishini vaqt chizig‘iga joylashtiradigan metod qaysi?
+
+A) Obyekt biografiyasi
+
+B) Madaniy avtobiografiya
+
+C) Kirish diagnostikasi
+
+D) Reyting jadvali
+
+To‘g‘ri javob: A
+
+8-savol
+Obyekt tanlashga qo‘yiladigan talablardan qaysi biri mualliflik huquqi va nozik mavzularni hisobga oladi?
+
+A) Etik-huquqiy maqbullik
+
+B) Tushunarlilik
+
+C) Ilmiy ishonchlilik
+
+D) Ijtimoiy-madaniy mazmun
+
+To‘g‘ri javob: A
+
+9-savol
+Obyektning talaba va kelajakdagi o‘quvchilar yoshiga mosligi qaysi talab bilan belgilanadi?
+
+A) Tushunarlilik
+
+B) Provenans
+
+C) Iterativlik
+
+D) Aylanmalik
+
+To‘g‘ri javob: A
+
+10-savol
+«Bu obyekt bo‘yicha talabalar qanday savol beradi?» degan savol qaysi talabga tegishli?
+
+A) Muloqot va faoliyat uchun imkoniyat
+
+B) Faqat etik talab
+
+C) Faqat raqamli katalog
+
+D) Faqat texnik xavfsizlik
+
+To‘g‘ri javob: A

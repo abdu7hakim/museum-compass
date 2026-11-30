@@ -1,0 +1,130 @@
+Kahoot Test (10 ta savol)
+1-savol
+Bolalar ishtirok etgan intervyu, ovoz yoki shaxsiy hikoyadan foydalanish uchun kimning ruxsati olinadi?
+
+A) Ota-ona yoki maktab ruxsati
+
+B) Faqat sinf sardorining ruxsati
+
+C) Hech kimning ruxsati shart emas
+
+D) Faqat reklama agentligining ruxsati
+
+To‘g‘ri javob: A
+
+2-savol
+Sun’iy intellekt yordamida tayyorlangan matn yoki tarjima bilan qanday ishlanadi?
+
+A) Inson uni faktik va madaniy aniqlik bo‘yicha tekshirib, qayd qoldiradi
+
+B) Tekshirmasdan to‘g‘ridan-to‘g‘ri nashr etiladi
+
+C) Noaniq provenansni to‘ldirish uchun ishlatiladi
+
+D) Tarixiy shaxs nomidan dalilsiz «ovoz» yaratish uchun qo‘llanadi
+
+To‘g‘ri javob: A
+
+3-savol
+Pilot sinov vaqtida ma’lumot yig‘ishda qanday qoidaga amal qilinadi?
+
+A) Zarur bo‘lmagan shaxsiy ma’lumotlar minimal yoki umuman yig‘ilmaydi
+
+B) Barcha foydalanuvchilarning telefon raqami va uy manzili majburiy olinadi
+
+C) Pasport nusxasi talab qilinadi
+
+D) Bank kartasi ma’lumotlari so‘raladi
+
+To‘g‘ri javob: A
+
+4-savol
+Qulaylik (accessibility) loyihada qachon ko‘zda tutiladi?
+
+A) Boshidanoq dastlabki dizayn talabi sifatida
+
+B) Faqat loyiha butunlay yakunlangandan keyin
+
+C) Faqat imtihon kuni ertalab
+
+D) Faqat yuqori tezlikdagi internet uchun
+
+To‘g‘ri javob: A
+
+5-savol
+Qaysi alt-matn varianti yaxshi va mazmunli hisoblanadi?
+
+A) «Ko‘k-yashil sirlangan chuqur kosa, ichida oq gul naqsh, Rishton, XIX asr oxiri.»
+
+B) «Kulolchilik idishi.»
+
+C) «Rasm 1.»
+
+D) «Noma’lum buyum.»
+
+To‘g‘ri javob: A
+
+6-savol
+Mahsulot nashr etilishidan yoki maktabda sinalishidan oldin nechta sifat darvozasidan o‘tadi?
+
+A) 6 ta sifat darvozasidan
+
+B) 2 ta sifat darvozasidan
+
+C) 3 ta sifat darvozasidan
+
+D) 10 ta sifat darvozasidan
+
+To‘g‘ri javob: A
+
+7-savol
+Biror sifat darvozasidan o‘tmagan mahsulot bilan nima qilinadi?
+
+A) Qayta ishlashga qaytariladi
+
+B) Darhol yakuniy baho qo‘yiladi
+
+C) Hech qanday o‘zgarishsiz nashr qilinadi
+
+D) Arxivda o‘chirib tashlanadi
+
+To‘g‘ri javob: A
+
+8-savol
+Olti sifat darvozasidan qaysi biri tashqi auditoriya sinovi va «muammo – tuzatish» jurnalini tekshiradi?
+
+A) 6. Foydalanuvchi dalili
+
+B) 1. Faktik ishonchlilik
+
+C) 4. Qulaylik
+
+D) 5. Etika va huquq
+
+To‘g‘ri javob: A
+
+9-savol
+Versiyalash jarayonida uchinchi versiya kimlar bilan sinaladi?
+
+A) Maktab o‘quvchilari bilan
+
+B) Faqat kompyuter dasturi bilan
+
+C) Faqat kassa xodimlari bilan
+
+D) Faqat bo‘sh zalda
+
+To‘g‘ri javob: A
+
+10-savol
+Baholash rubrikasida (100 ball) «Kontent va provenansning aniqligi» va «Ijtimoiy-madaniy chuqurlik va ko‘p ovozlilik» mezonlariga necha balldan ajratilgan?
+
+A) Har biriga 20 balldan
+
+B) Har biriga 5 balldan
+
+C) Har biriga 50 balldan
+
+D) Har biriga 10 balldan
+
+To‘g‘ri javob: A

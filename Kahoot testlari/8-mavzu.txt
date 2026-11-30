@@ -1,0 +1,130 @@
+Kahoot Test (10 ta savol)
+1-savol
+«V-MAKON–6» nomidagi «makon» so‘zi nimani anglatadi?
+
+A) Dalil, talqin, muallif va auditoriya tutashadigan pedagogik makonni
+
+B) Faqat kompyuter xotirasidagi bo‘sh joyni
+
+C) Oddiy rasmlar va fayllar papkasini
+
+D) Muzey binosining kvadrat metrini
+
+To‘g‘ri javob: A
+
+2-savol
+Virtual muzey va real muzey munosabati qanday?
+
+A) Virtual muzey real muzeyni almashtirmaydi, uni to‘ldiradi
+
+B) Virtual muzey real muzeyni butunlay bekor qiladi
+
+C) Ikkalasi bir-biriga mutlaqo aloqasiz
+
+D) Faqat real muzeyda o‘rganish mumkin
+
+To‘g‘ri javob: A
+
+3-savol
+V-MAKON–6 texnologiyasining «V» bosqichida qanday mahsulot yaratiladi?
+
+A) Loyiha pasporti
+
+B) Exit ticket
+
+C) Dars ishlanmasi
+
+D) Verifikatsiya jurnali
+
+To‘g‘ri javob: A
+
+4-savol
+Qaysi bosqichda obyektning muzey katalogi va mustaqil manbasi qiyoslanib, huquq hamda noziklik tekshiriladi?
+
+A) M – manba, metadata, kontekst
+
+B) V – vazifa va auditoriya
+
+C) K – kooperativ kuratorlik
+
+D) N – natija va transfer
+
+To‘g‘ri javob: A
+
+5-savol
+Raqamli obyekt pasporti V-MAKON–6 ning qaysi bosqichida yaratiladi?
+
+A) A – artefaktni multimodal pasportlash
+
+B) O – onlayn fasilitatsiya
+
+C) V – vazifa va auditoriya
+
+D) N – natija va yangilash
+
+To‘g‘ri javob: A
+
+6-savol
+Virtual muzeyning nechta pedagogik qatlami mavjud?
+
+A) 6 ta
+
+B) 3 ta
+
+C) 8 ta
+
+D) 4 ta
+
+To‘g‘ri javob: A
+
+7-savol
+Alt-matn, subtitr, kontrast va sodda til virtual muzeyning qaysi pedagogik qatlamiga kiradi?
+
+A) Qulaylik qatlami
+
+B) Etika va huquq qatlami
+
+C) Kontent va provenans qatlami
+
+D) Monitoring qatlami
+
+To‘g‘ri javob: A
+
+8-savol
+Virtual ekspozitsiyaning eng kichik sifat birligi nima deb ataladi?
+
+A) Raqamli obyekt pasporti
+
+B) Kirish chiptasi
+
+C) Oddiy rasm fayli
+
+D) Audio yozuv
+
+To‘g‘ri javob: A
+
+9-savol
+Raqamli obyekt pasporti oddiy kartochkadan nimasi bilan farq qiladi?
+
+A) Provenans, muqobil talqin, huquqiy holat, qulaylik va pedagogik vazifani birlashtiradi
+
+B) Faqat rasm o‘lchamini va fayl formatini ko‘rsatadi
+
+C) Unda hech qanday manba va sana yozilmaydi
+
+D) Faqat ekskursovodlar uchun yopiq saqlanadi
+
+To‘g‘ri javob: A
+
+10-savol
+Raqamli obyekt pasportida versiyalar va o‘zgartirish sababini qayd etish nima uchun kerak?
+
+A) Guruh a’zolarining haqiqiy hissasini va yangilanish tarixini ko‘rsatish uchun
+
+B) Fayl hajmini kattalashtirish uchun
+
+C) Pasportni o‘chirib tashlash uchun
+
+D) Faqat sanani bezash uchun
+
+To‘g‘ri javob: A

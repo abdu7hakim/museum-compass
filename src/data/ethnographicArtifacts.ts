@@ -1,0 +1,298 @@
+export type EthnographicArtifact = {
+  id: string
+  titleUz: string
+  originalTitle: string
+  culturalGroup: string
+  continent: string
+  countryOrRegion: string
+  period: string
+  creator: string
+  origin: string
+  materials: string
+  technique: string
+  dimensions: string
+  function: string
+  museum: string
+  museumLocation: string
+  museumUrl: string
+  image: string
+  imageAlt: string
+  imageSource: string
+  imageSourceUrl: string
+  imageLicense: string
+  imageLicenseUrl: string
+  map: {
+    latitude: number
+    longitude: number
+    zoom: number
+    bounds: string
+    note: string
+  }
+  description: string
+}
+
+const vamTermsUrl = 'https://www.vam.ac.uk/info/va-websites-terms-conditions'
+const vamImageLicense = '© Victoria and Albert Museum, London. V&A Explore shartlari: notijorat foydalanish, tasvirning uzun tomoni 768 px dan oshmasligi va V&A kontenti loyiha umumiy mazmunining 25%idan ortmasligi kerak; Creative Commons litsenziyasi emas.'
+
+function vamImage(imageId: string) {
+  return `https://framemark.vam.ac.uk/collections/${imageId}/full/768,/0/default.jpg`
+}
+
+export const ethnographicArtifacts: EthnographicArtifact[] = [
+  {
+    id: 'bukhara-suzani',
+    titleUz: 'Buxoro suzanisi',
+    originalTitle: 'Suzani (T.120-1929)',
+    culturalGroup: 'O‘zbekiston hunarmandchiligi',
+    continent: 'Osiyo',
+    countryOrRegion: 'O‘zbekiston',
+    period: 'XVIII–XIX asrlar',
+    creator: 'Noma’lum; V&A katalogi Buxoroni ehtimoliy kelib chiqish joyi deb ko‘rsatadi',
+    origin: 'Buxoro, O‘zbekiston (ehtimoliy; V&A kolleksiya yozuvi)',
+    materials: 'Paxta mato va qizil ipak ip',
+    technique: 'Besh enli paxta matoga ipak ip bilan kashta; ladder, couching va tambour choklari',
+    dimensions: '174 × 252,5 sm',
+    function: 'Suzani — uy-ro‘zg‘or va bezak uchun ishlatilgan kashtali mato; aynan ushbu buyumning dastlabki vazifasi qayd etilmagan.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A kolleksiyasida, ko‘rish uchun buyurtma talab qilinadi',
+    museumUrl: 'https://collections.vam.ac.uk/item/O360736/suzani-unknown/',
+    image: vamImage('2026PV7446'),
+    imageAlt: 'V&A kolleksiyasidagi qizil ipak kashtali Buxoro suzanisi',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O360736/suzani-unknown/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: 39.77,
+      longitude: 64.42,
+      zoom: 8,
+      bounds: '63.8,39.3,65,40.2',
+      note: 'V&A yozuvida Buxoro ehtimoliy kelib chiqish joyi sifatida berilgan; belgi taxminiy hududni ko‘rsatadi, topilgan manzil emas.',
+    },
+    description: 'Bu suzani V&A kolleksiyasida T.120-1929 raqami bilan qayd etilgan. Muzey uni XVIII–XIX asrlarga mansub deb sanalaydi va Buxoroni ehtimoliy kelib chiqish joyi sifatida ko‘rsatadi; shuning uchun shaharni qat’iy tasdiqlangan fakt emas, katalogdagi ehtimol deb tushunish kerak. Buyum besh enli oqish paxta matosiga qizil ipak ip bilan ishlangan. Kashtada rombsimon panjara, yarimoy barglar, palmetta va o‘simliksimon bezaklar takrorlanadi. V&A tavsifida tikuvlar orasida ladder va couching usullari hamda chetiga tambour chok qo‘llangani qayd etilgan. O‘lchami 174 × 252,5 santimetr bo‘lib, bu uni kichik namunadan ko‘ra katta interyer matosi sifatida tasavvur qilishga imkon beradi. Suzani Markaziy Osiyoda uy matolari va bezak an’analari bilan bog‘liq, biroq V&A aynan ushbu buyumning dastlabki vazifasi yoki buyurtmachisini aniqlamagan. U muzeyga P. E. Newberry oilasi tomonidan topshirilgan. Muallif va aniq ishlab chiqarilgan qishloq noma’lum; ekspozitsiyada bu bo‘shliqlarni taxmin bilan to‘ldirmaymiz.',
+  },
+  {
+    id: 'japanese-kimono',
+    titleUz: 'Karp va sharsharali kimono',
+    originalTitle: 'Kimono (T.65-1915)',
+    culturalGroup: 'Yaponiya',
+    continent: 'Osiyo',
+    countryOrRegion: 'Yaponiya',
+    period: '1860–1880-yillar',
+    creator: 'Noma’lum; V&A katalogida muallif ko‘rsatilmagan',
+    origin: 'Yaponiya',
+    materials: 'Kulrang-yashil va to‘q ko‘k ipak',
+    technique: 'Brokad ipak to‘qimasi; uzun qo‘shimcha arqoq iplar bilan bezak',
+    dimensions: '142,5 × 134 sm',
+    function: 'Kiyim; aynan sahnada yoki kundalik hayotda kiyilgani aniqlanmagan.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A yozuvida hozir namoyish etilmayotgani qayd qilingan',
+    museumUrl: 'https://collections.vam.ac.uk/item/O126744/kimono-unknown/',
+    image: vamImage('2019MB1788'),
+    imageAlt: 'V&A kolleksiyasidagi kulrang-yashil ipak, karp va sharshara tasvirli kimono',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O126744/kimono-unknown/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: 36.2,
+      longitude: 138.25,
+      zoom: 5,
+      bounds: '128,30,146,46',
+      note: 'Kolleksiya yozuvida faqat Yaponiya ko‘rsatilgan. Xarita mamlakat hududini taxminan belgilaydi; aniq ishlab chiqarilgan shahar ma’lum emas.',
+    },
+    description: 'V&A kolleksiyasidagi ushbu kimono 1860–1880-yillarda Yaponiyada tayyorlangan. Kulrang-yashil ipak yuzasida karplar sharshara va girdobli suv orasida tasvirlangan, ichki astari esa to‘q ko‘k ipakdan. Karpning sharsharadan sakrab ajdahoga aylanishi haqidagi xitoy rivoyati Sharqiy Osiyoda muvaffaqiyat va yuksalish timsoli sifatida talqin qilingan; V&A aynan shu naqshni buyumning bezagiga bog‘laydi. Tasvir uzun qo‘shimcha arqoq iplar yordamida to‘qilgan, bu usul muzey tavsifida kimono matosi uchun noodatiy deb qayd etilgan. Donor T. B. Clarke-Thornhill kiyim mashhur kabuki aktyori Ichikawa Danjūrō IX ga tegishli bo‘lganini aytgan, ammo bu egalik tarixi donor bergan ma’lumot sifatida saqlanadi. Kimono sahnada kiyilganmi yoki sahnadan tashqaridami — noma’lum. Shu bois uni aniq teatr kostyumi deb ko‘rsatmaymiz. 142,5 × 134 santimetrli buyum V&A ning East Asia kolleksiyasiga kiradi; muallif to‘qimachi noma’lum.',
+  },
+  {
+    id: 'maori-flax-cloak',
+    titleUz: 'Māori zig‘ir tolali plashi',
+    originalTitle: 'Cloak (T.59-1951)',
+    culturalGroup: 'Māori xalqi',
+    continent: 'Okeaniya',
+    countryOrRegion: 'Yangi Zelandiya',
+    period: 'XIX asr',
+    creator: 'Noma’lum; V&A katalogida muallif ko‘rsatilmagan',
+    origin: 'Yangi Zelandiya',
+    materials: 'Zig‘ir tolasi (flax), qora tukchalar va popuklar',
+    technique: 'Tolalarni twining usulida o‘rash va to‘qish',
+    dimensions: '172,7 × 137,2 sm',
+    function: 'Yelkaga tashlanadigan plash; aynan kim kiyganligi yoki marosimdagi vazifasi qayd etilmagan.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A East Storehouse kolleksiyasi',
+    museumUrl: 'https://collections.vam.ac.uk/item/O360650/cloak-cloak-unknown/',
+    image: vamImage('2019MG4314'),
+    imageAlt: 'V&A kolleksiyasidagi zig‘ir tolasi, qora tuk va popukli Māori plashi',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O360650/cloak-cloak-unknown/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: -41.2,
+      longitude: 172.5,
+      zoom: 4,
+      bounds: '165,-48,179,-33',
+      note: 'V&A yozuvi kelib chiqishni Yangi Zelandiya darajasida beradi; aniq iwi, manzil yoki topilgan joy qayd qilinmagan.',
+    },
+    description: 'V&A katalogida “Cloak” deb nomlangan bu plash XIX asrga mansub Māori buyumidir. Kolleksiya yozuvi uning Yangi Zelandiyada tayyorlanganini, zig‘ir tolalari twining usulida o‘ralib-to‘qilganini va qora tukchalar hamda chetlaridagi popuklar bilan bezatilganini bildiradi. O‘lchami 172,7 × 137,2 santimetr; material va tuzilish uni tanaga tashlab kiyiladigan haqiqiy plash sifatida ko‘rsatadi. Māori to‘qimachiligida mahalliy o‘simlik tolalarini tayyorlash va qo‘lda to‘qish muhim hunarmandchilik bilimlarini talab qilgan. Biroq V&A ushbu buyum uchun aniq iwi, muallif, egasi, foydalanish marosimi yoki ramziy bezak ma’nosini bermaydi. Shu sabab uni muayyan qabila yoki marosimga bog‘lamaymiz, shuningdek, katalogda ko‘rsatilmagan naqsh ma’nosini taxmin qilmaymiz. Buyum muzeyga Mrs J. Slade tomonidan berilgan va T.59-1951 inventar raqamiga ega. Uning ahamiyati Māori tolali kiyim tayyorlash an’anasi va XIX asr moddiy madaniyatining muzeyda saqlanib qolgan aniq namunasidir.',
+  },
+  {
+    id: 'ewe-kente-cloth',
+    titleUz: 'Ewe kente matosi',
+    originalTitle: 'Kente (CIRC.321-1964)',
+    culturalGroup: 'Ewe xalqi, Gana',
+    continent: 'Afrika',
+    countryOrRegion: 'Gana',
+    period: 'XX asr o‘rtalari',
+    creator: 'Noma’lum; V&A kolleksiya yozuvi',
+    origin: 'Gana janubi-sharqidagi Volta hududi; V&A Ewe to‘qimachiligi deb tasniflaydi',
+    materials: 'Qo‘lda to‘qilgan paxta',
+    technique: 'Taxminan 10 sm kenglikdagi 19 ta mato tasmasini bir-biriga tikish; qo‘shimcha arqoq naqshi',
+    dimensions: '283 × 200 sm (maksimal)',
+    function: 'Katta wrapper, ya’ni tanaga o‘rab kiyiladigan mato bo‘lishi ehtimol; V&A o‘lchamidan kelib chiqib shunday taxmin qiladi.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A East Storehouse kolleksiyasi',
+    museumUrl: 'https://collections.vam.ac.uk/item/O164606/kente/',
+    image: vamImage('2012FT9997'),
+    imageAlt: 'V&A kolleksiyasidagi barg naqshli Ewe kente matosi',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O164606/kente/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: 6.5,
+      longitude: 0.6,
+      zoom: 6,
+      bounds: '-0.8,5.5,1.8,7.8',
+      note: 'V&A matoni Gana va Ewe to‘qimachilik an’anasi bilan bog‘laydi; aniq qishloq yoki ustaxona ko‘rsatilmagan.',
+    },
+    description: 'Bu kente matosi V&A kolleksiyasida CIRC.321-1964 raqami bilan saqlanadi. Muzey uni XX asr o‘rtalarida Ganada tayyorlangan, Ewe to‘qimachiligiga mansub buyum deb ta’riflaydi. Mato taxminan 10 santimetr kenglikdagi 19 ta qo‘lda to‘qilgan paxta tasmasini tikib birlashtirish orqali hosil qilingan. Markazdagi ayrim tasmalarda qo‘shimcha arqoq usuli bilan barg shakllari tushirilgan. V&A bu naqshni Ewe jamoasida qayd etilgan “Daraxtdan uzib olinsam, yashay olmayman” maqoli bilan bog‘laydi; bu talqin muzey katalogiga tegishli va barcha kente naqshlariga umumlashtirilmasligi kerak. Katta o‘lchami — 283 × 200 santimetrgacha — V&A ni uni erkaklar o‘rab kiyadigan wrapper bo‘lishi mumkin degan xulosaga olib kelgan, lekin bu vazifa qat’iy isbot emas. Kente tasmalari rang, to‘qish va choklarni uyg‘unlashtiruvchi murakkab mahoratni ko‘rsatadi. Buyum to‘qimachilik o‘qituvchisi va kolleksioner Mary Kirby vasiyati bilan muzeyga kelgan; alohida to‘quvchining ismi noma’lum.',
+  },
+  {
+    id: 'inuit-dolls-coat',
+    titleUz: 'Inuit qo‘g‘irchog‘i uchun mo‘ynali palto',
+    originalTitle: 'Coat (T.62-1919)',
+    culturalGroup: 'Inuit xalqi',
+    continent: 'Shimoliy Amerika',
+    countryOrRegion: 'Shimoliy Amerika (mamlakat va jamoa aniqlanmagan)',
+    period: 'Taxminan 1900-yil',
+    creator: 'Noma’lum; V&A katalogida muallif ko‘rsatilmagan',
+    origin: 'Shimoliy Amerika; V&A qisqa tavsifida Inuit buyumi sifatida berilgan',
+    materials: 'Mo‘yna, teri va munchoqlar',
+    technique: 'Tikish va munchoq bilan bezash',
+    dimensions: '46,4 × 18,4 sm; qo‘g‘irchoq uchun miniatura kiyim',
+    function: 'Qo‘g‘irchoqqa kiydiriladigan miniatyura palto; katta yoshli odam kiyimi emas.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A East Storehouse kolleksiyasi',
+    museumUrl: 'https://collections.vam.ac.uk/item/O361107/coat-coat-unknown/',
+    image: vamImage('2011ER6300'),
+    imageAlt: 'V&A kolleksiyasidagi mo‘yna, teri va munchoqdan tayyorlangan Inuit qo‘g‘irchoq paltosi',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O361107/coat-coat-unknown/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: 65,
+      longitude: -90,
+      zoom: 2,
+      bounds: '-170,45,-45,85',
+      note: 'V&A faqat Shimoliy Amerika mintaqasini qayd etgan. Marker hududiy yo‘naltirgich, aniq kelib chiqish yoki topilgan joy emas.',
+    },
+    description: 'V&A kolleksiyasidagi T.62-1919 raqamli buyum katalogda “Coat” deb ataladi; qisqa tavsifida u taxminan 1900-yilga oid, mo‘yna, teri va munchoqlardan tayyorlangan Inuit qo‘g‘irchoq paltosi sifatida aniqlangan. Muhim farq shundaki, bu 46,4 × 18,4 santimetrli miniatyura kiyim: katta yoshli odam kiyadigan parka yoki palto emas. Katalog materiallarni, tikish va munchoq bezagini qayd etadi, ammo aniq Inuit jamoasi, hudud, buyumning yaratuvchisi yoki qo‘g‘irchoq kimga tegishli bo‘lganini ko‘rsatmaydi. Shu sabab uni muayyan hudud yoki marosimga bog‘lash mumkin emas. Mo‘yna va teridan foydalanish Arktika muhitiga mos kiyim tayyorlash bilimlari bilan aloqador bo‘lsa-da, aynan shu miniatyura qanday maqsadda tikilgani manbada ochilmagan. Muzeyga H. A. Kennedy tomonidan berilgan. Bu buyum kichik o‘lchami va qo‘g‘irchoqqa mo‘ljallangan vazifasi bilan Inuit kiyim an’analarining to‘liq nusxasi emas, balki tarixiy miniatyura namunasidir.',
+  },
+  {
+    id: 'maya-huipil-patzun',
+    titleUz: 'Patzunlik ayol huipili',
+    originalTitle: 'Huipil (T.23-1931)',
+    culturalGroup: 'Maya to‘qimachilik an’anasi, Patzun',
+    continent: 'Shimoliy Amerika',
+    countryOrRegion: 'Gvatemala',
+    period: '1875–1890-yillar',
+    creator: 'Noma’lum; V&A katalogida muallif ko‘rsatilmagan',
+    origin: 'Patzun, Gvatemala',
+    materials: 'Paxta, qizil bo‘yalgan paxta va ipak ip',
+    technique: 'Belbog‘li dastgohda to‘qilgan matolarni tikish, kashtali choklar va ipak lenta bezagi',
+    dimensions: 'Taxminan 58,4 × 111,8 sm',
+    function: 'Huipil — ayollar kiyadigan an’anaviy bluzka; aynan ushbu nusxaning kundalik yoki marosimiy ishlatilgani noma’lum.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A East Storehouse kolleksiyasi',
+    museumUrl: 'https://collections.vam.ac.uk/item/O11106/huipil-unknown/',
+    image: vamImage('2006AT3679'),
+    imageAlt: 'V&A kolleksiyasidagi qizil chiziqli, ipak va paxtadan tikilgan Patzun huipili',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O11106/huipil-unknown/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: 14.68,
+      longitude: -91.01,
+      zoom: 9,
+      bounds: '-91.5,14.4,-90.6,15',
+      note: 'Patzun kelib chiqish joyi sifatida katalogda ko‘rsatilgan; marker qishloq miqyosidagi hududni bildiradi, topilgan nuqtani emas.',
+    },
+    description: 'Bu huipil — Gvatemalaning Patzun qishlog‘iga tegishli deb qayd etilgan ayollar bluzkasi bo‘lib, V&A uni 1875–1890-yillarga sanalaydi. Buyum ikki paxta mato bo‘lagidan tuzilgan; matolar yelkadan oshirib buklangan va qizil paxta hamda ipak ip bilan tikilgan. Katalogda belbog‘li dastgohda to‘qilgan chiziqli mato, bo‘yin atrofiga tikilgan och ko‘k ipak lenta, mayda ipak rozetkalar va ko‘krak qismidagi so‘ngan kashta izlari batafsil tasvirlangan. Muzey bu kashta izlari ta’mirlash emasligini va ehtimol egasini belgilagan bo‘lishi mumkinligini qayd etadi, lekin bu faqat taxmin. V&A tavsifi buyumni Patzun qishlog‘idagi “Indian huipil” deb ataydi; shu hududning to‘qimachiligi Maya an’anasi bilan bog‘liq bo‘lsa-da, alohida muallif yoki aniq Maya guruhi ko‘rsatilmagan. Shu bois sahifada u kengroq Maya to‘qimachilik merosi doirasida berilib, muayyan jamoaga qat’iy nisbat berilmaydi. O‘lchami taxminan 58,4 × 111,8 santimetr. Buyum Alfred Percival Maudslay vasiyati orqali V&A ga kelgan.',
+  },
+  {
+    id: 'javanese-wayang-arjuna',
+    titleUz: 'Arjunani tasvirlashi mumkin bo‘lgan wayang kulit qo‘g‘irchog‘i',
+    originalTitle: 'Javanese shadow puppet, possibly representing Arjuna (S.984-2011)',
+    culturalGroup: 'Yava xalqi, Indoneziya',
+    continent: 'Osiyo',
+    countryOrRegion: 'Indoneziya (Yava oroli)',
+    period: 'XIX asr oxiri – XX asr boshi',
+    creator: 'Noma’lum; V&A katalogida ustalar ko‘rsatilmagan',
+    origin: 'Yava oroli, Indoneziya',
+    materials: 'Teri, yog‘och va bo‘yoq',
+    technique: 'Teri o‘yib naqshlangan, bo‘yalgan va yog‘och tayoqchalar bilan biriktirilgan',
+    dimensions: 'Tojdan etakkacha 28 sm; qo‘llar oralig‘i 14 sm',
+    function: 'Wayang kulit soyali qo‘g‘irchoq teatrida ijro uchun ishlatilgan; aynan ushbu buyumning sahnadagi tarixi noma’lum.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A East Storehouse kolleksiyasi',
+    museumUrl: 'https://collections.vam.ac.uk/item/O1244102/javanese-shadow-puppet-possibly-representing-puppet-unknown/',
+    image: vamImage('2011FD2306'),
+    imageAlt: 'V&A kolleksiyasidagi oltin rangda bo‘yalgan, Yava soyali teatr qo‘g‘irchog‘i',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O1244102/javanese-shadow-puppet-possibly-representing-puppet-unknown/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: -7.5,
+      longitude: 110,
+      zoom: 6,
+      bounds: '105,-8.9,114,-5.5',
+      note: 'Katalog kelib chiqishni Java deb belgilaydi, lekin aniq shahar yoki ustaxona ma’lum emas.',
+    },
+    description: 'V&A dagi S.984-2011 raqamli qo‘g‘irchoq katalogda XIX asr va XX asr boshiga oid Yava soyali teatri buyumi sifatida qayd etilgan. Muzey uni Arjuna qahramonini tasvirlashi mumkin, deb ehtiyotkorlik bilan belgilaydi; obrazning aynan kimligi to‘liq tasdiqlanmagan. Qo‘g‘irchoq teri va yog‘ochdan yasalib, bo‘yoq bilan bezatilgan. Markaziy tayanch va qo‘llarga biriktirilgan tayoqchalar uni boshqarishga imkon beradi; tirsakdagi bo‘g‘inli qo‘llar harakatlantirilishi mumkin. V&A katalogida balandligi 28 santimetr, qo‘llar oralig‘i 14 santimetr deb berilgan. Wayang kulit — Yava soyali qo‘g‘irchoq teatri an’anasi bo‘lib, kesilgan teri shakllarining yoritilgan ekranda soya hosil qilishi bilan tanilgan. Ushbu buyumning qaysi tomoshada ishlatilgani yoki uning ustasi kimligi yozilmagan. Arjuna nomi ham taxminiy bo‘lgani uchun tavsifda “Arjunani tasvirlashi mumkin” deb qoladi. Buyum Lanchester kolleksiyasidan V&A ning Theatre and Performance to‘plamiga kelgan; uni muqaddas buyum deb ta’riflash uchun manbada asos yo‘q.',
+  },
+  {
+    id: 'precolumbian-peruvian-textile',
+    titleUz: 'Qadimgi Peru to‘qimachilik parchasi',
+    originalTitle: 'Textile (CIRC.67-1948)',
+    culturalGroup: 'And xalqlari to‘qimachilik an’anasi',
+    continent: 'Janubiy Amerika',
+    countryOrRegion: 'Peru',
+    period: '1533-yildan avval',
+    creator: 'Noma’lum; V&A katalogida ustalar qayd etilmagan',
+    origin: 'Peru; aniq topilgan joy va madaniyat noma’lum',
+    materials: 'Jun va paxta',
+    technique: 'Geometrik bezak va stilizatsiyalangan qushlar hoshiyasi bilan to‘qilgan',
+    dimensions: '36,8 × 22,2 sm',
+    function: 'To‘qimachilik parchasi; dastlabki buyum turi yoki vazifasi aniqlanmagan.',
+    museum: 'Victoria and Albert Museum',
+    museumLocation: 'London, Buyuk Britaniya; V&A East Storehouse kolleksiyasi',
+    museumUrl: 'https://collections.vam.ac.uk/item/O261276/textile-unknown/',
+    image: vamImage('2006BF4015'),
+    imageAlt: 'V&A kolleksiyasidagi geometrik naqshli va qushlar hoshiyali qadimgi Peru mato parchasi',
+    imageSource: 'Victoria and Albert Museum',
+    imageSourceUrl: 'https://collections.vam.ac.uk/item/O261276/textile-unknown/',
+    imageLicense: vamImageLicense,
+    imageLicenseUrl: vamTermsUrl,
+    map: {
+      latitude: -10,
+      longitude: -75,
+      zoom: 4,
+      bounds: '-82,-19,-68,1',
+      note: 'Katalog faqat Peru mamlakatini ko‘rsatadi; aniq topilgan joy va qaysi And xalqi tayyorlagani noma’lum.',
+    },
+    description: 'V&A CIRC.67-1948 raqamli to‘qimachilik parchasini 1533-yildan avvalgi davrga mansub va Peruda tayyorlangan deb qayd etadi. Uning o‘lchami 36,8 × 22,2 santimetr. Muzey tavsifida to‘q jigarrang fondagi geometrik naqsh va och jigarrang hoshiyada stilizatsiyalangan qushlar tasvirlangani ko‘rsatilgan. Materiallari jun va paxta; aniq tolalar turi, to‘quvchi va ishlab chiqarilgan joy katalogda aniqlanmagan. Shuningdek, V&A uni Inka, Nasca yoki boshqa alohida qadimgi And madaniyatiga qat’iy nisbat bermaydi. Shu sabab eksponat “Peru to‘qimachilik parchasi” deb nomlanadi va uning madaniy kelib chiqishi umumiy And hududi darajasida ifodalanadi. Qadimgi And jamiyatlarida to‘qimachilik kiyim, almashinuv va ijtimoiy hayotning muhim qismi bo‘lgan, biroq bu parchaning dastlabki buyum turi yoki marosimdagi vazifasi ma’lum emas. U H. Skrimshire tomonidan V&A ga berilgan. Muzey kolleksiyasida saqlanishi uning noyob saqlangan to‘qima tuzilishi va naqshlarini o‘rganish imkonini beradi, ammo noma’lum ma’lumotlar taxmin bilan to‘ldirilmaydi.',
+  },
+]

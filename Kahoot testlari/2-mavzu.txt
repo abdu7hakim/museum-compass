@@ -1,0 +1,130 @@
+Kahoot Test (10 ta savol)
+1-savol
+«MUZEY–KOMPAS» modelida «kompas» metaforasi nimani anglatadi?
+
+A) Muzeyda bitta yakuniy ma’noni yodlashni
+
+B) Dalil, qadriyat, ovozlar va mas’uliyat o‘rtasida yo‘nalish topishni
+
+C) Faqat geografik xaritada yo‘l ko‘rsatishni
+
+D) Ekskursiya vaqtini o‘lchashni
+
+To‘g‘ri javob: B
+
+2-savol
+«MUZEY–KOMPAS» modeli nechta asosiy blok va qanday mexanizmdan iborat?
+
+A) 3 ta blok va nazorat komissiyasidan
+
+B) 5 ta blok va teskari aloqa mexanizmidan
+
+C) 6 ta blok va reyting tizimidan
+
+D) 4 ta blok va imtihon jadvalidan
+
+To‘g‘ri javob: B
+
+3-savol
+Modelning qaysi bloki «Kim bilan?» degan savolga javob beradi?
+
+A) Maqsadli blok
+
+B) Metodologik blok
+
+C) Tashkiliy-subyektli blok
+
+D) Diagnostik-natijaviy blok
+
+To‘g‘ri javob: C
+
+4-savol
+Madaniy merosni «muzlatilgan qadriyat» emas, avlodlar va bugungi fuqarolik mas’uliyati o‘rtasidagi jonli munosabat sifatida ko‘radigan yondashuv qaysi?
+
+A) Aksiologik-madaniy yondashuv
+
+B) Raqamli-konstruktivistik yondashuv
+
+C) Faqat texnik yondashuv
+
+D) Statistik yondashuv
+
+To‘g‘ri javob: A
+
+5-savol
+A.N.Leontev faoliyat nazariyasiga tayangan va shaxs faoliyatda rivojlanishini ta’kidlaydigan yondashuv qaysi?
+
+A) Germenevtik yondashuv
+
+B) Faoliyatli-loyihaviy yondashuv
+
+C) Fasilitativ-dialogik yondashuv
+
+D) Kompetensiyaviy yondashuv
+
+To‘g‘ri javob: B
+
+6-savol
+Model tamoyillaridan qaysi biri talabaning maqsad qo‘yishdan baholashgacha o‘z faoliyatini ongli boshqarishini bildiradi?
+
+A) Subyektlik
+
+B) Tizimlilik
+
+C) Fanlararo aloqadorlik
+
+D) Shaxsga yo‘naltirilganlik
+
+To‘g‘ri javob: A
+
+7-savol
+RACI matritsasida «A» harfi qanday rolni bildiradi?
+
+A) Bevosita bajaruvchi
+
+B) Yakuniy javobgar
+
+C) Maslahat beruvchi
+
+D) Xabardor qilinuvchi
+
+To‘g‘ri javob: B
+
+8-savol
+Universitet va muzey hamkorligini semestr boshida rasmiylashtiradigan hujjat nima deb ataladi?
+
+A) «Pedagogik buyurtma»
+
+B) «Moliyaviy smeta»
+
+C) «Ekskursiya chiptasi»
+
+D) «Imtihon qaydnomasi»
+
+To‘g‘ri javob: A
+
+9-savol
+K–O–M–P–A–S algoritmida «O» bosqichi nimani anglatadi?
+
+A) Obyektni daliliy o‘qish
+
+B) O‘quvchilarni saralash
+
+C) Ovoz berish jarayoni
+
+D) Obyektga taqiq qo‘yish
+
+To‘g‘ri javob: A
+
+10-savol
+K–O–M–P–A–S algoritmining «S» bosqichida asosiy e’tibor nimaga qaratiladi?
+
+A) Sinf va hamjamiyatga pedagogik transferga
+
+B) Faqat kirish testini yechishga
+
+C) Muzey zalini yopishga
+
+D) Faqat nazariy ta’rif yozishga
+
+To‘g‘ri javob: A
