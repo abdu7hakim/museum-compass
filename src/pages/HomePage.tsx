@@ -42,8 +42,8 @@ export function HomePage() {
             Tarix, san’at va madaniyat xazinalarini<br className="hero-copy-break" /> bir maskanda kashf eting.
           </p>
           <div className="hero-actions">
-            <Link to="/exhibitions" className="button button-gold">To‘plamni ko‘rish <ArrowRight size={16} /></Link>
-            <Link to="/virtual-tour" className="button-watch"><PlayCircle size={25} strokeWidth={1.2} />Sayohatni boshlash</Link>
+            <Link to="/museums" className="button button-gold">To‘plamni ko‘rish <ArrowRight size={16} /></Link>
+            <Link to="/museums" className="button-watch"><PlayCircle size={25} strokeWidth={1.2} />Sayohatni boshlash</Link>
           </div>
           <a className="hero-scroll" href="#welcome" aria-label="Batafsil ma’lumot uchun pastga o‘ting"><ArrowDown size={14} /></a>
         </div>
@@ -113,7 +113,7 @@ export function HomePage() {
           <p className="eyebrow">Istalgan joydan tashrif buyuring</p>
           <h2>Bir zum to‘xtang.<br /><em>Virtual sayohatga chiqing.</em></h2>
           <p>Muzey xonalari bo‘ylab sayr qiling va e’tiboringizni tortgan tafsilotlarni yaqindan tomosha qiling.</p>
-          <Link to="/virtual-tour" className="button button-outline-light">Sayohatni boshlash <ArrowRight size={15} /></Link>
+          <Link to="/museums" className="button button-outline-light">Sayohatni boshlash <ArrowRight size={15} /></Link>
         </div>
       </section>
 

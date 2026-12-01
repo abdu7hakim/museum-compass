@@ -51,7 +51,7 @@ function SectionHero({ page }: { page: CatalogKind }) {
   )
 }
 
-function ResourceDialog({ resource, onClose, video = false }: { resource: Resource; onClose: () => void; video?: boolean }) {
+function ResourceDialog({ resource, onClose, video = false, assignment = false }: { resource: Resource; onClose: () => void; video?: boolean; assignment?: boolean }) {
   const closeButtonRef = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     const previousFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null
@@ -102,7 +102,13 @@ function ResourceDialog({ resource, onClose, video = false }: { resource: Resour
               Havolani ochish ↗
             </a>
           )}
-          {!video && <div className="preview-notice">Hujjat ko‘rinishi hozircha namuna. To‘liq resursni ko‘rsatish uchun muzey hujjatlar kutubxonasini ulang.</div>}
+          {!video && (
+            <div className="preview-notice">
+              {assignment
+                ? 'Bajargan ishingizni elektron portfoliongizda saqlang. Topshiriqni sayt orqali yuborish funksiyasi hozircha mavjud emas.'
+                : 'Hujjat ko‘rinishi hozircha namuna. To‘liq resursni ko‘rsatish uchun muzey hujjatlar kutubxonasini ulang.'}
+            </div>
+          )}
           {resource.format && !video && <button className="button button-dark" type="button" onClick={() => downloadDetails(resource.title, resource.format ?? 'hujjat')}><ArrowDownToLine size={15} /> Ma’lumotni yuklab olish</button>}
         </div>
       </section>
@@ -306,7 +312,7 @@ function AssignmentList({ items, onSelect }: { items: Resource[]; onSelect: (ite
               <span className="assignment-file-icon"><FileText size={19} /></span>
               <span className="assignment-copy">
                 <strong>{item.title}</strong>
-                <small>{item.category} · {item.date}</small>
+                <small>{item.category}{item.date ? ` · ${item.date}` : ''}</small>
               </span>
               {item.status && <span className={`assignment-status assignment-status-${item.status.toLowerCase().replace(' ', '-')}`}>{statusLabels[item.status]}</span>}
               <ArrowRight className="assignment-row-arrow" size={16} />
@@ -316,7 +322,7 @@ function AssignmentList({ items, onSelect }: { items: Resource[]; onSelect: (ite
       ) : (
         <div className="empty-state"><Search size={20} /><p>Hozircha topshiriqlar topilmadi.</p></div>
       )}
-      <p className="assignment-note">Topshiriqlar va holatlar namuna sifatida berilgan. Aniq muddatlar tasdiqlangach yangilanadi.</p>
+      <p className="assignment-note">Topshiriqlar 1–11-hafta materiallariga asoslangan. Bajarilgan ishlarni elektron portfoliongizda saqlang.</p>
     </section>
   )
 }
@@ -813,7 +819,7 @@ export function CatalogPage({ page }: { page: CatalogKind }) {
         <ResourceDialog resource={selectedVideo} video onClose={() => setIsModalOpen(false)} />
       )}
       {page !== 'videos' && page !== 'weekly' && selected && (
-        <ResourceDialog resource={selected.resource} video={selected.video} onClose={() => setSelected(null)} />
+        <ResourceDialog resource={selected.resource} video={selected.video} assignment={page === 'assignments'} onClose={() => setSelected(null)} />
       )}
     </>
   )
